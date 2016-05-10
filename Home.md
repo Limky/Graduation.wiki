@@ -13,6 +13,11 @@
 ###**2. 연구내용과 방법**
 
 모바일디바이스는 Zxing 바코드 스캔 라이브러리에서 제공되는 barcode 스캔 기술을 이용하여 검은색과 하얀색 bar의 간격으로 표현되는 아날로그 신호를 영상인식을 거쳐 디지털 디바이스가 인식할 수 있는 디지털 신호로 변환시키고 해당 콘텐츠에 접근한다.
+
+<img src=https://github.com/Limky/Graduation/blob/master/Documentations/image/picture%201.PNG>
+<p align="center">
+그림 1. Mobile Barcode Scan을 통한 시스템 구조
+</p>
   
 변환된 디지털신호는 barcode의 고유한 번호로 추출되어 해독되고, 그림 1.에서 소비자 flow와 같이 고유한 바코드 번호는 다시 서버와 데이터베이스로부터 해당상품의 콘텐츠를 load 할 수 있는 key값으로 사용된다.
 
