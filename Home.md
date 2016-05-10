@@ -1,4 +1,4 @@
-##Product review service through mobile barcode scanning technology
+##Product review service through mobile barcode scanning technology (Our Graduation Project)
 ***
 ###**1. 연구 필요성 및 문제점**
 
