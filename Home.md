@@ -40,5 +40,5 @@
 
 [ 2 ] 해외 유사 프로젝트([Purchx](http://www.purchxapp.com)) (accessed March,15,2016)
 
-[ 3 ] Google cloud Messaging service ([GCM]https://developers.google.com/cloud-messaging/) (accessed April,1,2016)
+[ 3 ] Google cloud Messaging service ([GCM](https://developers.google.com/cloud-messaging/)) (accessed April,1,2016)
 ***
