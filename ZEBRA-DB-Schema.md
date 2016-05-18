@@ -28,7 +28,7 @@ CREATE TABLE `zebra`.`product` (
   `barcode` VARCHAR(45) NOT NULL,  
   `productName` VARCHAR(45) NOT NULL,  
   `description` LONGTEXT NOT NULL,  
-  `starPoint` INT NOT NULL,  
+  `starPoint` DOUBLE NOT NULL,  
   `category` VARCHAR(45) NOT NULL,  
   `productUrl` VARCHAR(45) NOT NULL,  
   `scanCount` INT NOT NULL,  
@@ -41,6 +41,6 @@ CREATE TABLE IF `zebra`.`review` (
   `id` VARCHAR(45) NOT NULL,  
   `barcode` VARCHAR(45) NOT NULL,  
   `reviewText` LONGTEXT NOT NULL,  
-  `starPoint` INT NOT NULL,  
+  `starPoint` DOUBLE NOT NULL,  
   PRIMARY KEY (`index`))  
 
